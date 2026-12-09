@@ -1,0 +1,25 @@
+{
+  "chainId": 84532,
+  "contracts": {
+    "AgentPolicyRegistry": "0xD2d250DBD4FC44A6d4c0916ee6e5B286b1ffe9D0",
+    "CollateralisedPut": "0xBebBc10EE3480F59bCDF5DCbC1746B6E10bAD46D",
+    "CreditPool": "0x01360b7b4AaB94a2Fb863dCbf7ba693020FD4010",
+    "MockStockMarket": "0xe688D577Ad6Fe94B836BD2E9c510A2c62816140a",
+    "MockStockToken": "0x82d0EB0ed28dD1c23E1606338eeB22e4D0712D32",
+    "OperatingReserve": "0x339afA8a45D65563072B18dfB9094446499aa26f",
+    "ProtectedCreditVault": "0x9c071634AE7C3AdcfB3DA09AB7Dbebc3b67F9B4e",
+    "RevenueSplitter": "0x40A57e182Fce36e9E879A87BA88824C4ec0D583e",
+    "TreasuryVault": "0x0baeB970b3249d2EDe383382290b37030d26c8e8",
+    "USD": "0xba15fc821b5054449Aab9d94B6D8B959EA8d94F4"
+  },
+  "deployedAt": 1794805630,
+  "deployedAtBlock": 59418809,
+  "roles": {
+    "agent": "0x5056e2dbCa3093C0BA386Ff82f0AA263625554f0",
+    "computeVendor": "0xF564FC269A5574F3caf47E562828614EF65347E6",
+    "customer": "0xfA86a5E3335cce6c01615b276d60aC0334BCc0fE",
+    "owner": "0x613D0D89e08aa417B7D2e5761A3909f0DEF5CC57",
+    "writer": "0x838Ab7A2123DA238895E7757cDe9f49A5213109B"
+  },
+  "usdMode": "mock-tusd"
+}

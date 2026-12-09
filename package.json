@@ -1,0 +1,42 @@
+{
+  "name": "bounded",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Bounded: protected working capital for autonomous agents (Base Sepolia testnet).",
+  "packageManager": "pnpm@10.32.1",
+  "type": "module",
+  "scripts": {
+    "setup:wallets": "tsx scripts/setup-wallets.ts",
+    "check:env": "tsx scripts/check-env.ts",
+    "contracts:build": "tsx scripts/forge.ts build",
+    "contracts:test": "tsx scripts/forge.ts test",
+    "abi:export": "tsx scripts/export-abis.ts",
+    "deploy:sepolia": "tsx scripts/deploy.ts",
+    "fund:agent": "tsx scripts/fund-gas.ts",
+    "bridge:sepolia": "tsx scripts/bridge-from-sepolia.ts",
+    "demo:reset": "tsx scripts/demo-reset.ts",
+    "demo:run": "tsx scripts/demo-run.ts",
+    "x402:client": "tsx scripts/x402-client.ts",
+    "dev": "pnpm --filter @bounded/web dev",
+    "build": "pnpm --filter @bounded/web build",
+    "start": "pnpm --filter @bounded/web start",
+    "test": "pnpm contracts:test && pnpm test:ts",
+    "test:ts": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm --filter @bounded/web typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "dotenv": "^17.2.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "@bounded/agent": "workspace:*",
+    "@bounded/shared": "workspace:*",
+    "@x402/core": "2.31.0",
+    "@x402/evm": "2.31.0",
+    "@x402/fetch": "2.31.0",
+    "viem": "^2.57.19"
+  }
+}

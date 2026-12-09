@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+dist/
+.env
+.env.local
+.env.*.local
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+.data/
+*.log
+.DS_Store
